@@ -1,0 +1,209 @@
+/* Общие стили страницы */
+html, body {
+    margin: 0;
+    font-family: Calibri, sans-serif;
+    font-size: 10pt;
+}
+
+/* Размеры блоков */
+:root {
+    --menu-width: 22%;
+    --padding-base-size: 16px;
+}
+
+/* Верхний блок */
+.header {
+    padding: var(--padding-base-size);
+    background-color: #d6d6d6;
+    color: #172d31;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+/* Блочная вёрстка на float */
+.content {
+    overflow: auto;
+    background-color: #b9e3e1;
+}
+
+.left-bar {
+    float: left;
+    box-sizing: border-box;
+    width: var(--menu-width);
+    padding: var(--padding-base-size);
+}
+
+.left-bar a {
+    display: block;
+    padding: 6px 12px;
+}
+
+.main {
+    float: left;
+    box-sizing: border-box;
+    width: calc(100% - var(--menu-width));
+    min-height: 75vh;
+    padding: var(--padding-base-size);
+    overflow-x: auto;
+    background-color: #f4ffff;
+}
+
+.footer {
+    clear: both;
+}
+
+/* Стили ссылок */
+a {
+    font-size: 1.4rem;
+    padding: 0.5rem 1.5rem;
+    font-weight: bolder;
+    text-decoration: none;
+}
+
+a:hover {
+    border-bottom: solid 6px black;
+}
+
+.a-link {
+    padding: 0;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.active {
+    background-color: blueviolet;
+    color: floralwhite;
+}
+
+/* Заголовки и абзацы */
+h2 {
+    font-size: 1.6rem;
+    text-align: left;
+    margin: 12pt 0 0 0;
+    color: rgb(118, 171, 238);
+}
+
+p {
+    margin: 0 0 8pt 0;
+    text-align: justify;
+    font-size: 1.4rem;
+}
+
+/* Подвал страницы */
+.py-3 {
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.bg-black {
+    background-color: black;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-gray {
+    color: gray;
+}
+
+/* Общие стили таблиц */
+.article {
+    font-size: 1.4rem;
+}
+
+.article table {
+    border-collapse: collapse;
+    margin: 12pt 0;
+}
+
+.article th, .article td {
+    border: solid 1px #465369;
+    padding: 3pt 6pt;
+}
+
+.article th {
+    color: white;
+    background-color: #395a84;
+}
+
+.article tbody tr:nth-child(odd) {
+    background-color: #e2ebf5;
+}
+
+.article img {
+    max-width: 100%;
+    height: auto;
+}
+
+/*region Стили первой страницы */
+#page01 p {
+    text-indent: 1.27cm;
+}
+
+#page01 p:first-of-type, #page01 p:last-of-type {
+    font-family: Tahoma, sans-serif;
+    font-size: 1.6rem;
+}
+
+#page1-table1 {
+    width: 4.83cm;
+}
+
+#page1-table1 th, #page1-table1 td {
+    border: solid 1px black;
+    padding: 0 0.19cm;
+}
+
+#page1-table1 th {
+    background-color: #7fa5f9;
+    color: black;
+}
+
+#page1-table1 tr:nth-child(odd) td {
+    background-color: #3b4659;
+    color: floralwhite;
+}
+/*endregion */
+
+/*region Стили второй страницы */
+.kemerovo th {
+    background-color: #635079;
+}
+/*endregion */
+
+/*region Стили третьей страницы */
+.header .page3-h2 {
+    font-family: Cambria, sans-serif;
+    font-size: 1.3rem;
+    color: #4F81BD;
+}
+
+.chukotka li p {
+    margin: 0;
+}
+
+.chukotka ul {
+    list-style-image: url(../images/marker1.png);
+}
+
+.chukotka ul:last-of-type {
+    list-style-image: url(../images/marker2.png);
+}
+
+.cell-layout {
+    width: 100%;
+    max-width: 16.5cm;
+    table-layout: fixed;
+}
+
+.article .cell-layout td {
+    padding: 0;
+    height: 0.85cm;
+    background-color: white;
+    border: solid 1px black;
+}
+/*endregion */
